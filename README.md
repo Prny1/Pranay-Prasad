@@ -1,4 +1,3 @@
-# Pranay-Prasad
 <h1 align="center">Hi 👋, I'm Pranay Prasadd</h1>
 💫 About Me:
 
