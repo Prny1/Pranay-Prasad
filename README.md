@@ -1,6 +1,7 @@
 # Pranay-Prasad
 <h1 align="center">Hi 👋, I'm Pranay Prasadd</h1>
-# 💫 About Me:
+💫 About Me:
+
 🔭 I’m currently learning Microservice , Kubernetes<br>🔭 I’m currently Looking for Backend ,  SDE Roles<br>💬 Ask me about Backend, Java, MySQL<br>📫 How to reach me pranayprasad75@gmail.com
 
 
